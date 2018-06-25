@@ -5,5 +5,5 @@
 * PBR
 * MBM
 * BIOS
-* UEFI
+* UEFI　<br>
 [第１回まとめ](https://github.com/IK1995/su-semi/wiki/%E7%AC%AC%EF%BC%91%E5%9B%9E%E3%81%BE%E3%81%A8%E3%82%81)
