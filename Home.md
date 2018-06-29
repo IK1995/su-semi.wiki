@@ -9,7 +9,7 @@ HTMLを無理やり貼り付けてるだけなのでところどころおかし�
 * MBM
 * BIOS
 * UEFI  
-##第２回
+## [第２回](https://github.com/IK1995/su-semi/wiki/%E7%AC%AC%EF%BC%92%E5%9B%9E%E3%81%BE%E3%81%A8%E3%82%81)
 * ファイルシステム  
 * フロッピーディスク  
 * セクタとクラスタ  
